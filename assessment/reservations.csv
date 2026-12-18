@@ -1,0 +1,11 @@
+﻿reservation_id,channel,check_in,check_out,revenue,status
+101,Airbnb,2026-01-03,2026-01-06,360,confirmed
+102,Booking,2026-01-10,2026-01-15,625,confirmed
+103,Airbnb,2026-01-18,2026-01-20,240,cancelled
+104,Direct,2026-02-01,2026-02-05,480,confirmed
+105,Airbnb,2026-02-08,2026-02-10,300,confirmed
+106,Booking,2026-02-12,2026-02-15,,confirmed
+107,Direct,2026-03-01,2026-03-07,720,confirmed
+105,Airbnb,2026-02-08,2026-02-10,300,confirmed
+108,Airbnb,2026-03-12,2026-03-16,520,confirmed
+109,Direct,2026-03-21,2026-03-20,100,confirmed
